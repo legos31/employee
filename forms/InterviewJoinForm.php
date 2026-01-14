@@ -33,8 +33,8 @@ class InterviewJoinForm extends Model
     {
         return [
             'date' => 'Date',
-            'first_name' => 'First Name',
-            'last_name' => 'Last Name',
+            'firstName' => 'First Name',
+            'lastName' => 'Last Name',
             'email' => 'Email',
         ];
     }
